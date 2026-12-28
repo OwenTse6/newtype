@@ -80,13 +80,12 @@ Reusable client method:
 Min time taken: 29 ms
 Most time taken: 273 ms
 Average time taken: 68 ms
-<details>
 
 ##Roadmap
 
 - [x] Time multiple requests and report min, max, and average.
 - [x] Reuse connections (keep-alive) for more realistic and efficient results.
-- [ ] Command-line options (URL, number of requests).
+- [x] Command-line options (URL, number of requests).
 - [ ] Handle failed requests and timeouts without crashing.
 - [ ] Percentiles (p50, p95).
 - [ ] Send requests concurrently.
