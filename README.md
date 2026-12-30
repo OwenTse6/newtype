@@ -168,5 +168,5 @@ Average time taken: 68 ms
 - [x] Reuse connections (keep-alive) for more realistic and efficient results.
 - [x] Command-line options (URL, number of requests).
 - [x] Handle failed requests and timeouts without crashing.
-- [ ] Percentiles (p50, p95).
+- [x] Percentiles (p50, p95).
 - [ ] Send requests concurrently.

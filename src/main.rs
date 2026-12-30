@@ -66,5 +66,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         println!("No successful results, no stats will be displayed.");
     }
 
+    times.sort();
+
+    let p_50: f64 = 0.5 * times.len() as f64;
+    let p_95: f64 = 0.95 * times.len() as f64;
+
+    let p50_rounded = p_50.ceil();
+    let p_95_rounded = p_95.ceil();
+
+    println!("p50: {} ms, p95: {} ms",times[p50_rounded as usize - 1], times[p_95_rounded as usize - 1]);
+
     Ok(())
 }
